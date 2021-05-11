@@ -1,5 +1,3 @@
-Welcome to the modular-cards.css wiki!
-
 Start by downloading the code from the main branch. Use "template.html" as a basis for the page, modify the page as you wish, as long as the basic element hierarchy is kept intact.
 
 New cards are added under the **main** tag. Cards use the **article** tag. 
