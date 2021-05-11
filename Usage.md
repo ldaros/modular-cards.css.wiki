@@ -26,4 +26,4 @@ Sidenav element:
 
 - **img** is the icon on the left, you can link your own icon there. 
 
-Don't forget to also add your own tittle and links to the navbar, they are all found under the <header> tag.
+Don't forget to also add your own tittle and links to the navbar, they are all found under the **header** tag.
